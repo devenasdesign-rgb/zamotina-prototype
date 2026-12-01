@@ -33,11 +33,13 @@ const stackingEnabled = window.matchMedia(
 const stackInset = 12;
 const stackSpacing = 64;
 let stackFrame = 0;
+const renderedShifts = processCards.map(() => 0);
 
 function updateProcessStack() {
   stackFrame = 0;
   if (!stackingEnabled.matches) {
     processCards.forEach(card => card.style.removeProperty('--stack-shift'));
+    renderedShifts.fill(0);
     return;
   }
 
@@ -49,7 +51,12 @@ function updateProcessStack() {
 
   processCards.forEach((card, index) => {
     const shift = Math.max(0, stackInset + index * stackSpacing - positions[index] - release);
-    card.style.setProperty('--stack-shift', `${shift}px`);
+    const difference = shift - renderedShifts[index];
+    renderedShifts[index] = Math.abs(difference) < 0.4
+      ? shift
+      : shift - Math.max(-14, Math.min(14, difference * 0.28));
+    card.style.setProperty('--stack-shift', `${renderedShifts[index]}px`);
+    if (renderedShifts[index] !== shift) scheduleProcessStack();
   });
 }
 
