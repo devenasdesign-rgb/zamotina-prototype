@@ -85,3 +85,7 @@ html{scroll-padding-top:80px}
 .hero-photo .hero-slide:nth-child(2){object-position:center 42%}
 .hero-photo .hero-slide:nth-child(1),.hero-photo .hero-slide:nth-child(4){object-position:center 55%}
 @media(prefers-reduced-motion:reduce){.hero-track{transition:none}}
+
+/* Header contact link without a filled button. */
+.header .header-button{background:transparent;color:var(--ink);padding-inline:0;justify-content:flex-end;transform:none}
+.header .header-button:hover{background:transparent;transform:none;text-decoration:underline;text-underline-offset:5px}
