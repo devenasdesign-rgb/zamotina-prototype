@@ -7,11 +7,13 @@ if(menuButton&&navigation){
   document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu()});
   document.addEventListener('click',event=>{if(!event.target.closest('.header'))closeMenu()});
 }
-const aboutToggle=document.querySelector('.text-action[aria-controls="about-more"]');
-if(aboutToggle){
-  aboutToggle.addEventListener('click',()=>{const more=document.getElementById('about-more');const open=aboutToggle.getAttribute('aria-expanded')!=='true';more.hidden=!open;aboutToggle.setAttribute('aria-expanded',String(open));aboutToggle.firstChild.textContent=open?'Свернуть ':'Подробнее ';aboutToggle.querySelector('span').textContent=open?'−':'＋'});
+const aboutButton=document.querySelector('.text-action[aria-controls="about-dialog"]');
+const aboutDialog=document.getElementById('about-dialog');
+if(aboutButton&&aboutDialog){
+  aboutButton.addEventListener('click',()=>aboutDialog.showModal());
+  aboutDialog.querySelector('.about-dialog-close').addEventListener('click',()=>aboutDialog.close());
+  aboutDialog.addEventListener('click',event=>{if(event.target===aboutDialog)aboutDialog.close()});
 }
-
 
 const siteHeader=document.querySelector('.header');
 if(siteHeader){
