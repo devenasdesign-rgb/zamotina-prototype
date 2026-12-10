@@ -23,3 +23,16 @@
 .process-grid{grid-template-columns:minmax(0,1.27fr) minmax(0,1fr)}
 .steps li{grid-template-columns:110px 1fr}
 }
+
+/* Transparent fixed navigation over the opening image. */
+.header{position:fixed;top:0;left:0;right:0;width:100%;background:transparent;transition:background-color .2s ease}
+.header.is-scrolled{background:var(--paper)}
+.brand img{filter:brightness(0)}
+.hero{min-height:800px}.hero-photo{height:800px}
+.case-main{padding-top:165px}
+@media(max-width:760px){
+  .hero{min-height:0}
+  .hero-photo{height:calc(min(105vw,540px) + 70px)}
+  .case-main{padding-top:102px}
+  .header:has(.menu-toggle[aria-expanded="true"]){background:var(--paper)}
+}

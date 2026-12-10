@@ -12,3 +12,10 @@ if(aboutToggle){
   aboutToggle.addEventListener('click',()=>{const more=document.getElementById('about-more');const open=aboutToggle.getAttribute('aria-expanded')!=='true';more.hidden=!open;aboutToggle.setAttribute('aria-expanded',String(open));aboutToggle.firstChild.textContent=open?'Свернуть ':'Подробнее ';aboutToggle.querySelector('span').textContent=open?'−':'＋'});
 }
 
+
+const siteHeader=document.querySelector('.header');
+if(siteHeader){
+  const updateHeader=()=>siteHeader.classList.toggle('is-scrolled',window.scrollY>24);
+  updateHeader();
+  window.addEventListener('scroll',updateHeader,{passive:true});
+}
