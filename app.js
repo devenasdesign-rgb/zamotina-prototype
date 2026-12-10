@@ -25,7 +25,7 @@ if(heroTrack&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
   let slideIndex=2;
   let visible=true;
   const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting},{threshold:0.1});
-  observer.observe(heroTrack);
+  observer.observe(heroTrack.parentElement);
   heroTrack.addEventListener('transitionend',event=>{
     if(event.target!==heroTrack||event.propertyName!=='transform'||slideIndex!==0)return;
     heroTrack.style.transition='none';
