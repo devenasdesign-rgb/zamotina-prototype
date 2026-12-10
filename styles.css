@@ -88,4 +88,5 @@ html{scroll-padding-top:80px}
 
 /* Header contact link without a filled button. */
 .header .header-button{background:transparent;color:var(--ink);padding-inline:0;justify-content:flex-end;transform:none}
-.header .header-button:hover{background:transparent;transform:none;text-decoration:underline;text-underline-offset:5px}
+.header .header-button:hover{background:transparent;transform:none;text-decoration:none}
+.text-action:hover{text-decoration:none}
