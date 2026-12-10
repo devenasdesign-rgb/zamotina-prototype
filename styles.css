@@ -114,7 +114,7 @@ html{scroll-padding-top:80px}
 .about .section-heading span{display:none}
 @media(min-width:1101px){
   .about{grid-template-columns:minmax(0,24%) minmax(0,48%);justify-content:space-between;gap:0;padding-inline:clamp(20px,2.25vw,42px)}
-  .about-person{padding-top:0}
+  .about-person{padding-top:0;width:82%}
   .about-person img{height:auto;aspect-ratio:410/466;object-fit:cover}
   .about-person figcaption{margin:18px 0 0}
   .about-body{padding-top:0}
