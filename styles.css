@@ -80,7 +80,7 @@ html{scroll-padding-top:80px}
 
 /* Three photographs slide horizontally inside the opening image. */
 .hero-photo{position:relative}
-.hero-track{display:flex;width:100%;height:100%;transform:translateX(-200%);transition:transform 1.15s cubic-bezier(.76,0,.24,1);will-change:transform}
+.hero-track{display:flex;width:100%;height:100%;transform:translateX(-200%);transition:transform .7s cubic-bezier(.76,0,.24,1);will-change:transform}
 .hero-photo .hero-slide{display:block;flex:0 0 100%;width:100%;height:100%;object-fit:cover;object-position:center center}
 .hero-photo .hero-slide:nth-child(2){object-position:center 42%}
 .hero-photo .hero-slide:nth-child(1),.hero-photo .hero-slide:nth-child(4){object-position:center 55%}

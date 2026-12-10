@@ -38,5 +38,5 @@ if(heroTrack&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     if(!visible||document.hidden)return;
     slideIndex--;
     heroTrack.style.transform=`translateX(-${slideIndex*100}%)`;
-  },5200);
+  },3000);
 }
