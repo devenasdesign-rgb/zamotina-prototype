@@ -54,3 +54,24 @@
 .header-button{font-size:14px;text-transform:uppercase;letter-spacing:.01em}
 @media(max-width:1100px){.header nav{font-size:14px;gap:14px}}
 @media(max-width:760px){.header nav{font-size:14px;gap:20px}}
+
+/* Refined compact header proportions. */
+html{scroll-padding-top:80px}
+.section{scroll-margin-top:80px}
+.header{height:80px;grid-template-columns:230px 1fr 232px}
+.brand img{width:230px}
+.header nav,.header-button{font-size:12px}
+.case-main{padding-top:145px}
+@media(max-width:1100px){
+  .header{grid-template-columns:200px 1fr 205px}
+  .brand img{width:190px}
+  .header nav,.header-button{font-size:12px}
+}
+@media(max-width:760px){
+  html{scroll-padding-top:80px}
+  .section{scroll-margin-top:80px}
+  .header{height:80px;grid-template-columns:1fr auto}
+  .brand img{width:170px}
+  .header nav{top:80px;font-size:12px}
+  .case-main{padding-top:112px}
+}
