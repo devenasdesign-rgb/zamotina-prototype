@@ -157,3 +157,18 @@ html{scroll-padding-top:80px}
 }
 
 @media(prefers-reduced-motion:reduce){.services-side .button{transition:none}}
+
+
+/* Process section: compact steps with a smaller portrait image. */
+@media(min-width:761px){
+  .process{padding-inline:clamp(24px,5vw,100px);margin-top:145px}
+  .process h2{font-size:clamp(38px,3.2vw,52px);line-height:1}
+  .process-lead{max-width:680px;margin:26px auto 84px;font-size:16px;line-height:1.28}
+  .process-grid{grid-template-columns:minmax(0,58%) minmax(0,32%);justify-content:space-between;gap:0}
+  .steps{gap:32px}
+  .steps li{grid-template-columns:clamp(90px,9vw,145px) minmax(0,1fr);gap:0;font-size:16px;line-height:1.22}
+  .steps li>span{font-size:16px}
+  .steps h3{font-size:18px;line-height:1.2;margin-bottom:8px}
+  .steps p{max-width:520px}
+  .process-photo{width:100%;height:auto;aspect-ratio:280/345;object-fit:cover;object-position:center center}
+}
