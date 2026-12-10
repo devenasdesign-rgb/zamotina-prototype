@@ -170,5 +170,5 @@ html{scroll-padding-top:80px}
   .steps li>span{font-size:16px}
   .steps h3{font-size:18px;line-height:1.2;margin-bottom:8px}
   .steps p{max-width:520px}
-  .process-photo{width:100%;height:auto;aspect-ratio:280/345;object-fit:cover;object-position:center center}
+  .process-photo{position:sticky;top:100px;align-self:start;width:100%;height:auto;aspect-ratio:280/345;object-fit:cover;object-position:center center}
 }
