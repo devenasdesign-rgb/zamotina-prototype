@@ -17,3 +17,9 @@
 .footer-bottom .contact-links{grid-column:1}.social-icons{grid-column:2;display:flex;gap:12px;justify-content:flex-end;align-items:end}.social-icons span{width:48px;height:48px;border:1px solid #fff;display:grid;place-items:center;font-size:15px;font-weight:700;line-height:1;text-transform:uppercase}.social-icons span:nth-child(2){font-size:24px}.social-icons span:nth-child(3){font-size:22px}
 @media(max-width:760px){.social-icons span{width:37px;height:37px}.social-icons{gap:7px}.footer-bottom{gap:20px}}
 
+
+@media(min-width:761px){
+.hero-photo img,.about-person img,.service img,.service:nth-child(2) img,.service:nth-child(3) img,.project-photo img{object-position:center bottom}
+.process-grid{grid-template-columns:minmax(0,1.27fr) minmax(0,1fr)}
+.steps li{grid-template-columns:110px 1fr}
+}
