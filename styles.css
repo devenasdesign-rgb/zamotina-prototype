@@ -142,5 +142,5 @@ html{scroll-padding-top:80px}
   .service{padding-top:34px;margin-bottom:32px}
   .service h3{font-size:clamp(21px,1.55vw,28px)}
   .service p{font-size:16px;line-height:1.35;max-width:650px;margin:26px 0 24px}
-  .service img{height:auto;aspect-ratio:2.03;object-fit:cover}
+  .service img{height:auto;aspect-ratio:2.03;object-fit:cover;object-position:center 35%}
 }
