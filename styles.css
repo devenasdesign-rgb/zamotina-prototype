@@ -240,3 +240,18 @@ html{scroll-padding-top:80px}
 
 /* Consistent button labels on every page. */
 .button,.project .button,.header .header-button,.about-body .text-action{font-size:16px;text-transform:uppercase}
+
+/* Keep the expanded button label inside the navigation on tablet widths. */
+@media(min-width:761px) and (max-width:900px){
+  .header{grid-template-columns:1fr auto}
+  .brand img{width:190px}
+  .header .header-button{display:none}
+  .menu-toggle{display:flex;width:44px;height:44px;border:0;background:none;flex-direction:column;justify-content:center;gap:6px;cursor:pointer;z-index:2}
+  .menu-toggle span{width:27px;height:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+  .menu-toggle[aria-expanded=true] span:first-child{transform:translateY(8px) rotate(45deg)}
+  .menu-toggle[aria-expanded=true] span:nth-child(2){opacity:0}
+  .menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-8px) rotate(-45deg)}
+  .header nav{display:none;position:absolute;top:80px;left:0;right:0;background:var(--paper);padding:25px 20px 35px;box-shadow:0 15px 25px #30231f1a;flex-direction:column;align-items:flex-start;gap:20px;font-size:14px}
+  .header nav.is-open{display:flex}
+  .header:has(.menu-toggle[aria-expanded="true"]){background:var(--paper)}
+}
