@@ -174,12 +174,12 @@ html{scroll-padding-top:80px}
 }
 
 
-/* Show project photographs at their natural aspect ratios in a compact column grid. */
-.case-gallery{display:block;columns:4;column-gap:10px}
-.case-gallery img,.case-gallery img:nth-child(3n+2){display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;break-inside:avoid;margin:0 0 10px}
-@media(min-width:761px) and (max-width:900px){.case-gallery{columns:3}}
-@media(max-width:760px){.case-gallery{display:block;columns:2}}
-@media(max-width:500px){.case-gallery{columns:1}}
+/* Keep the project photo sequence while showing every image at its natural height. */
+.case-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:10px}
+.case-gallery img,.case-gallery img:nth-child(3n+2){display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;min-height:0;margin:0}
+@media(min-width:761px) and (max-width:900px){.case-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.case-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.case-gallery{grid-template-columns:1fr}}
 
 
 /* Keep project navigation and footer within narrow screens. */
