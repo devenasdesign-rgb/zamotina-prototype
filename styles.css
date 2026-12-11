@@ -227,10 +227,10 @@ html{scroll-padding-top:80px}
 @media(min-width:761px) and (max-height:800px){.footer-mark{top:104px;width:200px}}
 
 /* Running text across the site. */
-.about-body p,.about-dialog-copy p,.service p,.process-lead,.steps p{font-size:14px}
+.about-body p,.about-dialog-copy p,.service p,.process-lead,.steps p{font-size:16px}
 
 /* Compact the portrait and its caption to match the surrounding copy. */
-.about-person figcaption{font-size:14px;white-space:nowrap}
+.about-person figcaption{font-size:16px;white-space:nowrap}
 @media(min-width:1101px){.about-person{width:68%}}
 @media(min-width:761px) and (max-width:1100px){.about-person{width:82%}}
 @media(max-width:760px){.about-person{width:82%}.about-person img{height:auto;aspect-ratio:410/466}}
