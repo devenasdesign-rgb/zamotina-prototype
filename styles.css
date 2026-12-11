@@ -239,7 +239,7 @@ html{scroll-padding-top:80px}
 .service h3{font-size:18px}
 
 /* Consistent button labels on every page. */
-.button,.project .button,.header .header-button,.about-body .text-action{font-size:16px;text-transform:uppercase}
+.button,.project .button,.header .header-button,.about-body .text-action{font-size:14px;text-transform:uppercase}
 
 /* Keep the expanded button label inside the navigation on tablet widths. */
 @media(min-width:761px) and (max-width:900px){
