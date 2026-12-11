@@ -255,3 +255,6 @@ html{scroll-padding-top:80px}
   .header nav.is-open{display:flex}
   .header:has(.menu-toggle[aria-expanded="true"]){background:var(--paper)}
 }
+
+/* The process photograph is now a looping interior video. */
+video.process-photo{display:block;background:var(--paper)}
