@@ -225,3 +225,6 @@ html{scroll-padding-top:80px}
 @media(max-width:760px){.footer-mark{top:105px;width:190px;height:auto}}
 @media(max-width:760px) and (max-height:650px){.footer-mark{top:90px;width:160px}}
 @media(min-width:761px) and (max-height:800px){.footer-mark{top:104px;width:200px}}
+
+/* Match running copy to the 12px navigation text. */
+.about-body p,.about-dialog-copy p,.service p,.process-lead,.steps p{font-size:12px}
