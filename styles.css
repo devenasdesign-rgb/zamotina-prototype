@@ -213,3 +213,9 @@ html{scroll-padding-top:80px}
 .social-icons.has-motion.is-visible .social-icon:nth-child(3){transition-delay:.18s}
 @media(hover:hover){.social-icons.has-motion.is-visible .social-icon:hover{transform:translateY(-4px);background-color:rgba(255,255,255,.13);transition-delay:0s}}
 @media(prefers-reduced-motion:reduce){.social-icons.has-motion .social-icon{opacity:1;transform:none;transition:none}}
+
+/* Use one scale for primary headings; the opening hero keeps its own size. */
+:root{--primary-heading-size:52px}
+@media(max-width:1100px){:root{--primary-heading-size:42px}}
+@media(max-width:760px){:root{--primary-heading-size:34px}}
+.about .section-heading h2,.services-side h2,.portfolio h2,.process h2,.footer h2,.case-intro h1,.about-dialog h2{font-size:var(--primary-heading-size);line-height:1.08}
