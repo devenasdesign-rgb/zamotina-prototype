@@ -65,3 +65,23 @@ if(servicesSection){
     document.fonts?.ready.then(setButtonLift);
   }
 }
+
+
+const footerParallax=document.querySelector('.footer');
+if(footerParallax&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  let frame=0;
+  const updateFooterParallax=()=>{
+    frame=0;
+    const rect=footerParallax.getBoundingClientRect();
+    if(rect.bottom<0||rect.top>window.innerHeight)return;
+    const progress=Math.max(0,Math.min(1,(window.innerHeight-rect.top)/(window.innerHeight+rect.height)));
+    const shift=(progress-.5)*rect.height*.24;
+    footerParallax.style.setProperty('--footer-parallax-y',`${shift.toFixed(1)}px`);
+  };
+  const requestFooterParallax=()=>{
+    if(!frame)frame=requestAnimationFrame(updateFooterParallax);
+  };
+  requestFooterParallax();
+  window.addEventListener('scroll',requestFooterParallax,{passive:true});
+  window.addEventListener('resize',requestFooterParallax);
+}
