@@ -267,18 +267,18 @@ video.process-photo{display:block;background:var(--paper)}
   .hero-button{margin-top:24px}
 }
 
-/* Mobile navigation: a full-height dark drawer with its own contact action. */
+/* Mobile navigation: a full-height panel in the site palette. */
 .menu-cta{display:none}
 @media(max-width:900px){
   .header{z-index:100}
   .header:has(nav.is-open){background:transparent}
-  .header:has(nav.is-open)::before{content:"";position:fixed;inset:0;background:rgba(0,0,0,.58);z-index:1}
-  .header nav,.header nav.is-open{display:flex;position:fixed;top:0;right:0;bottom:0;left:auto;width:min(82vw,520px);height:100vh;height:100dvh;padding:110px clamp(28px,6vw,48px) 28px;flex-direction:column;justify-content:flex-start;align-items:stretch;gap:clamp(28px,4.5vh,50px);overflow-y:auto;background:#1b1b1b;color:#fff;box-shadow:none;font-size:clamp(21px,5.2vw,27px);font-weight:400;line-height:1.2;white-space:normal;visibility:hidden;opacity:0;transform:translateX(100%);pointer-events:none;transition:transform .35s ease,opacity .35s ease,visibility .35s;z-index:2}
+  .header:has(nav.is-open)::before{content:"";position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:1}
+  .header nav,.header nav.is-open{display:flex;position:fixed;top:0;right:0;bottom:0;left:auto;width:min(82vw,520px);height:100vh;height:100dvh;padding:110px clamp(28px,6vw,48px) 28px;flex-direction:column;justify-content:flex-start;align-items:stretch;gap:clamp(28px,4.5vh,50px);overflow-y:auto;background:var(--paper);color:var(--ink);box-shadow:none;font-size:16px;font-weight:400;line-height:1.2;white-space:normal;visibility:hidden;opacity:0;transform:translateX(100%);pointer-events:none;transition:transform .35s ease,opacity .35s ease,visibility .35s;z-index:2}
   .header nav.is-open{visibility:visible;opacity:1;transform:translateX(0);pointer-events:auto}
   .header nav a:not(.menu-cta):hover{text-decoration:none;opacity:.7}
   .header .menu-toggle{position:relative;z-index:4}
   .header:has(nav.is-open) .menu-toggle{position:fixed;top:18px;right:18px}
-  .header:has(nav.is-open) .menu-toggle span{background:#fff}
+  .header:has(nav.is-open) .menu-toggle span{background:var(--ink)}
   .header nav .menu-cta{display:inline-flex;width:100%;margin-top:auto;min-height:60px;padding:14px 12px;background:var(--accent);color:#fff;font-size:14px;font-weight:600;text-align:center;white-space:normal;flex:none}
   .header nav .menu-cta:hover{text-decoration:none;background:#79533d}
   body:has(.header nav.is-open){overflow:hidden}
