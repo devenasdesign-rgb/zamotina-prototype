@@ -85,3 +85,16 @@ if(footerParallax&&!window.matchMedia('(prefers-reduced-motion: reduce)').matche
   window.addEventListener('scroll',requestFooterParallax,{passive:true});
   window.addEventListener('resize',requestFooterParallax);
 }
+
+
+const footerSocialIcons=document.querySelector('.social-icons');
+if(footerSocialIcons&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){
+  footerSocialIcons.classList.add('has-motion');
+  const iconObserver=new IntersectionObserver(entries=>{
+    if(entries[0].isIntersecting){
+      footerSocialIcons.classList.add('is-visible');
+      iconObserver.disconnect();
+    }
+  },{threshold:.15});
+  iconObserver.observe(footerSocialIcons);
+}
