@@ -195,3 +195,13 @@ html{scroll-padding-top:80px}
 @media(max-width:500px){
   .case-gallery{grid-template-columns:1fr}
 }
+
+
+/* Keep project navigation and footer within narrow screens. */
+@media(max-width:500px){
+  .case-next .button{width:100%;white-space:normal;text-align:center}
+  .footer-bottom{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-bottom .contact-links,.footer-bottom .social-icons{grid-column:1/-1}
+  .footer-bottom .social-icons{justify-content:flex-start}
+  .contact-links a{overflow-wrap:anywhere}
+}
