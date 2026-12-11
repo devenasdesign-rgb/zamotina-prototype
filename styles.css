@@ -87,7 +87,7 @@ html{scroll-padding-top:80px}
 @media(prefers-reduced-motion:reduce){.hero-track{transition:none}}
 
 /* Header contact link without a filled button. */
-.header .header-button{background:transparent;color:var(--ink);padding-inline:0;justify-content:flex-end;transform:none;font-weight:700}
+.header .header-button{background:transparent;color:var(--ink);padding-inline:0;justify-content:flex-end;transform:none;font-weight:600}
 .header .header-button:hover{background:transparent;transform:none;text-decoration:none}
 .header .header-button,.header .header-button:hover,.header .header-button:focus-visible,.text-action,.text-action:hover,.text-action:focus-visible{text-decoration:none}
 
