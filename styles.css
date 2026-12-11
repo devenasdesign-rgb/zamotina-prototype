@@ -219,3 +219,8 @@ html{scroll-padding-top:80px}
 @media(max-width:1100px){:root{--primary-heading-size:42px}}
 @media(max-width:760px){:root{--primary-heading-size:34px}}
 .about .section-heading h2,.services-side h2,.portfolio h2,.process h2,.footer h2,.case-intro h1,.about-dialog h2{font-size:var(--primary-heading-size);line-height:1.08}
+
+/* Give the footer monogram its intended scale and clear the fixed navigation. */
+.footer-mark{top:120px;width:230px;height:auto;max-width:calc(100% - 32px)}
+@media(max-width:760px){.footer-mark{top:105px;width:190px;height:auto}}
+@media(max-width:760px) and (max-height:650px){.footer-mark{top:90px;width:160px}}
