@@ -258,3 +258,11 @@ html{scroll-padding-top:80px}
 
 /* The process photograph is now a looping interior video. */
 video.process-photo{display:block;background:var(--paper)}
+
+/* Keep the mobile hero image, headline, and action in the first viewport. */
+@media(max-width:760px){
+  .hero{min-height:100vh;min-height:100svh}
+  .hero-photo{height:clamp(260px,52svh,520px)}
+  .hero-content{flex:1;padding:24px 16px 30px}
+  .hero-button{margin-top:24px}
+}
