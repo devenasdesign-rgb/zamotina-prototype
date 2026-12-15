@@ -7,14 +7,6 @@ if(menuButton&&navigation){
   document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu()});
   document.addEventListener('click',event=>{if(!event.target.closest('.header'))closeMenu()});
 }
-const aboutButton=document.querySelector('.text-action[aria-controls="about-dialog"]');
-const aboutDialog=document.getElementById('about-dialog');
-if(aboutButton&&aboutDialog){
-  aboutButton.addEventListener('click',()=>aboutDialog.showModal());
-  aboutDialog.querySelector('.about-dialog-close').addEventListener('click',()=>aboutDialog.close());
-  aboutDialog.addEventListener('click',event=>{if(event.target===aboutDialog)aboutDialog.close()});
-}
-
 const siteHeader=document.querySelector('.header');
 if(siteHeader){
   const updateHeader=()=>siteHeader.classList.toggle('is-scrolled',window.scrollY>24);
