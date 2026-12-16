@@ -10,9 +10,10 @@ html{scroll-padding-top:80px}
 .brand img{width:250px}
 .header nav{gap:clamp(18px,2.1vw,36px);font-size:14px;letter-spacing:.015em;text-transform:none}
 .header .header-button{min-width:230px;min-height:42px;padding:10px 24px;gap:8px;background:var(--accent);color:#fff;font-size:12px;font-weight:600;justify-content:center}
-.header .header-button span{font-size:18px;line-height:1}
+.header .header-button span{font-size:16px;line-height:1}
 .header .header-button:hover{background:var(--accent-hover)}
-.button{background:var(--accent);color:#fff;font-size:14px;letter-spacing:.008em}
+.button{background:var(--accent);color:#fff;font-size:12px;letter-spacing:.008em}
+.button span{font-size:16px;line-height:1}
 
 /* A single, still photograph with a quiet dark wash for white type. */
 .hero{height:calc(100svh - 80px);min-height:640px;margin-top:80px}
@@ -20,9 +21,9 @@ html{scroll-padding-top:80px}
 .hero::after{background:linear-gradient(90deg,rgba(41,26,22,.8) 0%,rgba(41,26,22,.48) 31%,rgba(41,26,22,.12) 65%,rgba(41,26,22,0) 88%)}
 .hero-content{width:min(920px,75%);justify-content:flex-end;align-items:flex-start;padding:0 0 clamp(112px,17vh,190px) clamp(36px,6.4vw,112px);color:#fff;text-align:left;text-shadow:none}
 .hero h1{max-width:900px;font-size:52px;font-weight:400;line-height:1.04;letter-spacing:.02em;white-space:normal;-webkit-text-stroke:0}
-.hero-link{width:330px;max-width:100%;min-height:60px;margin-top:86px;padding:12px 24px;justify-content:center;gap:26px;border:0;background:var(--accent);color:#fff;font-size:14px;font-weight:500;letter-spacing:.015em;box-shadow:none;text-transform:uppercase}
-.hero-link span{font-size:22px;line-height:1}
-.hero-link:hover{background:var(--accent-hover)}
+.hero-link{width:330px;max-width:100%;min-height:60px;margin-top:86px;padding:12px 24px;justify-content:center;gap:26px;border:0;background:var(--paper);color:var(--ink);font-size:12px;font-weight:500;letter-spacing:.015em;box-shadow:none;text-transform:uppercase}
+.hero-link span{font-size:16px;line-height:1}
+.hero-link:hover{background:#e2d9ce}
 
 /* The next section rises over the stationary opening photograph on scroll. */
 .hero{position:sticky;top:80px}
@@ -62,7 +63,7 @@ html{scroll-padding-top:80px}
 .project-caption{height:auto;min-height:54px;padding-top:14px;align-items:flex-start}
 .project-caption h3{font-size:16px;line-height:1.2;text-transform:uppercase}
 .project-caption span{font-size:14px}
-.project .button{width:100%;min-height:52px;background:var(--accent);color:#fff;font-size:14px}
+.project .button{width:100%;min-height:52px;background:var(--accent);color:#fff;font-size:12px}
 .project .button:hover{background:var(--accent-hover)}
 
 /* The process video stays pinned while the steps pass it. */
@@ -81,8 +82,8 @@ html{scroll-padding-top:80px}
 .footer h2{font-size:42px;line-height:1.1;letter-spacing:.015em}
 .contact-links{font-size:16px}
 .case-intro h1{font-size:42px}
-.footer .button{background:var(--accent);color:#fff;min-width:400px}
-.footer .button:hover{background:var(--accent-hover)}
+.footer .button{background:var(--paper);color:var(--ink);min-width:400px}
+.footer .button:hover{background:#e2d9ce}
 .footer-mark{top:110px}
 
 @media(max-width:1120px){
