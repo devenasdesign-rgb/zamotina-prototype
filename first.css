@@ -6,7 +6,10 @@ html{scroll-padding-top:80px}
 .hero-link,.footer .button{background:white;color:var(--ink)}
 .hero-link:hover,.footer .button:hover{background:#f5e6d5}
 .hero h1,.footer h2,.case-intro h1{text-wrap:balance}
-.hero-link{margin-top:clamp(36px,7vh,68px)}
+.hero::after{background:linear-gradient(90deg,rgba(41,26,22,.58),rgba(41,26,22,.36) 34%,rgba(41,26,22,.09) 66%,transparent 90%)}
+.hero h1{font-size:clamp(54px,5vw,64px);line-height:1.07}
+.hero-content{padding-bottom:120px}
+.hero-link{margin-top:40px}
 .about{align-items:start}
 .about-body p,.service p,.steps p,.process-lead{line-height:1.52}
 .about-body p{max-width:76ch;text-indent:0}
@@ -44,9 +47,10 @@ html{scroll-padding-top:80px}
 }
 @media(max-width:760px){
  .hero{min-height:440px}
- .hero h1{font-size:clamp(26px,8.2vw,36px);line-height:1.12}
- .hero-link{width:100%;margin-top:28px}
- .hero-content{padding:0 16px 42px}
+ .hero h1{font-size:clamp(28px,8.8vw,40px);line-height:1.12}
+ .hero-link{width:100%;margin-top:40px}
+ .hero-content{padding:0 16px 120px}
+ .hero::after{background:linear-gradient(180deg,transparent 20%,rgba(41,26,22,.24) 52%,rgba(41,26,22,.64))}
  .page-content{padding-top:76px}
  .about{display:flex;flex-direction:column;gap:26px}
  .about-person{width:100%;max-width:400px}
