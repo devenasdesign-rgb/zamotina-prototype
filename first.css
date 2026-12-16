@@ -70,9 +70,4 @@ html{scroll-padding-top:80px}
  .button span,.hero-link span{transition:transform .32s ease}
  .button:hover span,.hero-link:hover span{transform:translateX(5px) rotate(90deg)}
 }
-@media(prefers-reduced-motion:no-preference){
- .reveal-word{display:inline-block;vertical-align:top;clip-path:inset(-.05em -.12em -.03em)}
- .reveal-word>span{display:block;animation:first-rise .78s cubic-bezier(.22,.75,.22,1) var(--wait,0ms) backwards}
- @keyframes first-rise{from{transform:translateY(115%)}to{transform:none}}
-}
 @media(prefers-reduced-motion:reduce){.services-side .services-image img{height:100%;transform:none}}
