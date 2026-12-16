@@ -39,10 +39,10 @@ html{scroll-padding-top:80px}
 .services-side h2{font-size:42px;line-height:1.08;margin-bottom:68px}
 .services-side img{display:block;width:100%;height:min(calc(100svh - 240px),760px);object-fit:cover;object-position:center center}
 .service-list{min-width:0;padding-top:108px;counter-reset:service}
-.service{counter-increment:service;position:relative;margin:0;padding:62px 0 24px;border-top:1px solid var(--line)}
-.service::before{content:counter(service);position:absolute;top:20px;left:0;display:grid;place-items:center;width:34px;height:34px;background:#917259;color:#fff;font-size:14px;line-height:1}
-.service h3{font-size:16px;line-height:1.22;font-weight:600;text-transform:uppercase;color:var(--ink)}
-.service p{max-width:680px;margin:18px 0 0;font-size:14px;line-height:1.4;color:var(--ink)}
+.service{counter-increment:service;display:flex;flex-direction:column;align-items:flex-start;gap:20px;position:relative;margin:0;padding:20px 0;border-top:1px solid var(--line)}
+.service::before{content:counter(service);position:static;display:grid;place-items:center;flex:none;width:30px;height:30px;background:#917259;color:#fff;font-size:14px;line-height:1}
+.service h3{margin:0;font-size:16px;line-height:1.22;font-weight:600;text-transform:uppercase;color:var(--ink)}
+.service p{max-width:680px;margin:0;font-size:14px;line-height:1.4;color:var(--ink)}
 .service:last-of-type{margin-bottom:0;border-bottom:1px solid var(--line)}
 .services-cta{min-width:280px;margin-top:26px;background:var(--accent);color:#fff}
 .services-cta:hover{background:#a98b72}
@@ -126,7 +126,7 @@ html{scroll-padding-top:80px}
   .services-side h2{margin-bottom:30px}
   .services-side img{height:auto;max-height:480px;aspect-ratio:4/3;object-fit:cover}
   .service-list{padding-top:35px}
-  .service{padding-top:56px}
+  .service{padding:20px 0}
   .services-cta{width:100%}
   .portfolio{margin-top:120px;padding:0 16px}
   .portfolio h2{text-align:center;margin-bottom:30px}
