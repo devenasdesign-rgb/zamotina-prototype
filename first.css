@@ -12,7 +12,7 @@ html{scroll-padding-top:80px}
 .hero-link{margin-top:40px}
 .about{align-items:start}
 .about-body p,.service p,.steps p,.process-lead{line-height:1.52}
-.about-body p{max-width:76ch;text-indent:0}
+.about-body p{max-width:none;text-indent:0}
 .service::before{width:24px;height:24px;font-size:12px;background:var(--accent)}
 .service{gap:14px;padding:22px 0}
 .service-list{margin:0;padding:0}
