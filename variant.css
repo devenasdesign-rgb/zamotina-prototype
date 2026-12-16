@@ -42,7 +42,8 @@ html{scroll-padding-top:80px}
 .services{grid-template-columns:minmax(0,45%) minmax(0,1fr);gap:6%;padding:0 20px;margin-top:120px;align-items:start}
 .services-side{position:sticky;top:110px;align-self:start;display:block;min-height:0;height:auto;padding:0}
 .services-side h2{font-size:42px;line-height:1.08;margin-bottom:68px}
-.services-side img{display:block;width:100%;height:min(calc(100svh - 240px),760px);object-fit:cover;object-position:center center}
+.services-side .services-image{position:relative;width:100%;height:min(calc(100svh - 240px),760px);overflow:hidden}
+.services-side .services-image img{position:absolute;inset:0;display:block;width:100%;height:calc(100% + 96px);max-height:none;aspect-ratio:auto;object-fit:cover;object-position:center center;transform:translate3d(0,var(--services-image-y,-48px),0);will-change:transform}
 .service-list{min-width:0;padding-top:108px;counter-reset:service}
 .service{counter-increment:service;display:flex;flex-direction:column;align-items:flex-start;gap:20px;position:relative;margin:0;padding:20px 0;border-top:1px solid var(--line)}
 .service::before{content:counter(service);position:static;display:grid;place-items:center;flex:none;width:30px;height:30px;background:#917259;color:#fff;font-size:14px;line-height:1}
@@ -106,7 +107,7 @@ html{scroll-padding-top:80px}
   .hero h1{font-size:52px}
   .about{gap:5%}
   .services{gap:5%}
-  .services-side img{height:min(calc(100svh - 240px),680px)}
+  .services-side .services-image{height:min(calc(100svh - 240px),680px)}
 }
 @media(max-width:760px){
   .header{height:80px;padding:0 16px}
@@ -129,7 +130,7 @@ html{scroll-padding-top:80px}
   .services{display:block;margin-top:120px;padding:0 16px}
   .services-side{position:static}
   .services-side h2{margin-bottom:30px}
-  .services-side img{height:auto;max-height:480px;aspect-ratio:4/3;object-fit:cover}
+  .services-side .services-image{height:auto;max-height:480px;aspect-ratio:4/3}
   .service-list{padding-top:35px}
   .service{padding:20px 0}
   .services-cta{width:100%}
@@ -160,4 +161,4 @@ html{scroll-padding-top:80px}
   .service-list{padding-top:28px}
   .footer h2{font-size:28px}
 }
-@media(prefers-reduced-motion:reduce){.service,.services-cta{transition:none}}
+@media(prefers-reduced-motion:reduce){.service,.services-cta{transition:none}.services-side .services-image img{height:100%;transform:none;will-change:auto}}

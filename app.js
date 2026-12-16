@@ -16,6 +16,23 @@ if(siteHeader){
 
 const servicesSection=document.querySelector('#services');
 if(servicesSection){
+  const image=servicesSection.querySelector('.services-image img');
+  if(image&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    let imageFrame=0;
+    const updateImageParallax=()=>{
+      imageFrame=0;
+      const rect=servicesSection.getBoundingClientRect();
+      if(rect.bottom<0||rect.top>window.innerHeight)return;
+      const progress=Math.max(0,Math.min(1,(window.innerHeight-rect.top)/(window.innerHeight+rect.height)));
+      image.style.setProperty('--services-image-y',`${(-96+progress*96).toFixed(1)}px`);
+    };
+    const requestImageParallax=()=>{
+      if(!imageFrame)imageFrame=requestAnimationFrame(updateImageParallax);
+    };
+    requestImageParallax();
+    window.addEventListener('scroll',requestImageParallax,{passive:true});
+    window.addEventListener('resize',requestImageParallax);
+  }
   const side=servicesSection.querySelector('.services-side');
   const title=side?.querySelector('h2');
   const button=side?.querySelector('.button');
