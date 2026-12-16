@@ -39,18 +39,18 @@ html{scroll-padding-top:80px}
 .about-body p{max-width:900px;margin:0 0 22px;font-size:14px;line-height:1.4;text-indent:30px}
 
 /* Services: one large image next to numbered, compact descriptions. */
-.services{grid-template-columns:minmax(0,45%) minmax(0,1fr);gap:6%;padding:0 20px;margin-top:120px;align-items:start}
+.services{grid-template-columns:minmax(0,44%) minmax(0,1fr);gap:6%;padding:0 20px;margin-top:120px;align-items:stretch}
 .services-side{position:sticky;top:110px;align-self:start;display:block;min-height:0;height:auto;padding:0}
-.services-side h2{font-size:42px;line-height:1.08;margin-bottom:68px}
-.services-side .services-image{position:relative;width:100%;height:min(calc(100svh - 240px),760px);overflow:hidden}
+.services-side h2{font-size:42px;line-height:1.08;margin-bottom:50px}
+.services-side .services-image{position:relative;width:100%;height:auto;aspect-ratio:3/4;overflow:hidden}
 .services-side .services-image img{position:absolute;inset:0;display:block;width:100%;height:calc(100% + 96px);max-height:none;aspect-ratio:auto;object-fit:cover;object-position:center center;transform:translate3d(0,var(--services-image-y,-48px),0);will-change:transform}
-.service-list{min-width:0;padding-top:108px;counter-reset:service}
+.service-list{display:flex;flex-direction:column;min-width:0;padding-top:120px;counter-reset:service}
 .service{counter-increment:service;display:flex;flex-direction:column;align-items:flex-start;gap:20px;position:relative;margin:0;padding:20px 0;border-top:1px solid var(--line)}
 .service::before{content:counter(service);position:static;display:grid;place-items:center;flex:none;width:30px;height:30px;background:#917259;color:#fff;font-size:14px;line-height:1}
 .service h3{margin:0;font-size:16px;line-height:1.22;font-weight:600;text-transform:uppercase;color:var(--ink)}
 .service p{max-width:680px;margin:0;font-size:14px;line-height:1.4;color:var(--ink)}
 .service:last-of-type{margin-bottom:0;border-bottom:1px solid var(--line)}
-.services-cta{min-width:280px;margin-top:26px;background:var(--accent);color:#fff}
+.services-cta{min-width:280px;margin-top:auto;align-self:flex-start;background:var(--accent);color:#fff}
 .services-cta:hover{background:var(--accent-hover)}
 
 /* Featured work retains the established two-column interaction. */
@@ -107,7 +107,7 @@ html{scroll-padding-top:80px}
   .hero h1{font-size:52px}
   .about{gap:5%}
   .services{gap:5%}
-  .services-side .services-image{height:min(calc(100svh - 240px),680px)}
+  .service-list{padding-top:120px}
 }
 @media(max-width:760px){
   .header{height:80px;padding:0 16px}
@@ -133,7 +133,7 @@ html{scroll-padding-top:80px}
   .services-side .services-image{height:auto;max-height:480px;aspect-ratio:4/3}
   .service-list{padding-top:35px}
   .service{padding:20px 0}
-  .services-cta{width:100%}
+  .services-cta{width:100%;margin-top:26px}
   .portfolio{margin-top:120px;padding:0 16px}
   .portfolio h2{text-align:center;margin-bottom:30px}
   .projects{grid-template-columns:1fr;gap:42px}
