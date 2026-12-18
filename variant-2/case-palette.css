@@ -1,0 +1,5 @@
+/* Keep the project detail pages in the same airy palette as variant two. */
+.brand img{filter:none}
+.footer .button:hover,.header .header-button:hover{background:#eaf0f0}
+.header .header-button{background:#fff}
+.case-tags span{border-color:var(--line)}
