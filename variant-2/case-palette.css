@@ -1,5 +1,31 @@
-/* Keep the project detail pages in the same airy palette as variant two. */
+/* Project pages: a compact introduction followed by uninterrupted photography. */
+:root{--paper:#f7f9f8;--ink:#2d393d;--accent:#607a82;--accent-hover:#465f67;--line:#cad6d8}
+body{background:var(--paper);color:var(--ink);font-size:14px}
 .brand img{filter:none}
+.header.is-scrolled{background:var(--paper)}
+.header .header-button{background:transparent;color:var(--ink)}
 .footer .button:hover,.header .header-button:hover{background:#eaf0f0}
-.header .header-button{background:#fff}
-.case-tags span{border-color:var(--line)}
+.case-main{max-width:1800px;margin:0 auto;padding:125px clamp(20px,3vw,54px) 100px}
+.case-back{display:inline-block;margin-bottom:26px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.case-intro{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px}
+.case-intro h1{max-width:940px;font-size:42px;line-height:1.12}
+.case-tags span{border-color:var(--line);font-size:14px}
+.case-gallery{display:block;columns:3 270px;column-gap:18px}
+.case-gallery img,.case-gallery img:nth-child(3n+2){display:block;width:100%;height:auto;max-width:none;aspect-ratio:auto;object-fit:contain;margin:0 0 18px;break-inside:avoid}
+.case-next{margin-top:42px;padding-top:24px}
+.case-next .button{width:auto;min-width:260px;max-width:100%;font-size:12px}
+@media(max-width:900px){
+  .case-gallery{columns:2 250px;column-gap:14px}
+  .case-gallery img,.case-gallery img:nth-child(3n+2){margin-bottom:14px}
+}
+@media(max-width:600px){
+  .case-main{padding:108px 16px 70px}
+  .case-back{margin-bottom:20px}
+  .case-intro{display:flex;align-items:start;gap:12px;margin-bottom:26px}
+  .case-intro h1{font-size:28px;max-width:280px}
+  .case-tags{margin-top:0}
+  .case-tags span{padding:8px 10px;font-size:12px}
+  .case-gallery{columns:1;column-gap:0}
+  .case-gallery img,.case-gallery img:nth-child(3n+2){margin-bottom:16px}
+  .case-next{align-items:flex-start}
+}
