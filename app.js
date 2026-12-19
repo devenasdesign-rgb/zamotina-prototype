@@ -1,8 +1,11 @@
 const menuButton=document.querySelector('.menu-toggle');
 const navigation=document.querySelector('#navigation');
 if(menuButton&&navigation){
-  const closeMenu=()=>{menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Открыть меню');navigation.classList.remove('is-open')};
-  menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');navigation.classList.toggle('is-open',open)});
+  const menuHeader=menuButton.closest('.header');
+  const setMenuOpen=open=>{menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');navigation.classList.toggle('is-open',open);menuHeader?.classList.toggle('menu-active',open);document.body.classList.toggle('menu-open',open)};
+  const closeMenu=()=>setMenuOpen(false);
+  menuButton.addEventListener('click',()=>setMenuOpen(menuButton.getAttribute('aria-expanded')!=='true'));
+  menuHeader?.querySelector('.menu-backdrop')?.addEventListener('click',closeMenu);
   navigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
   document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu()});
   document.addEventListener('click',event=>{if(!event.target.closest('.header'))closeMenu()});
