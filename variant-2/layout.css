@@ -63,8 +63,9 @@ footer{display:grid;grid-template-columns:49.3% 1fr;gap:20px;margin-bottom:20px}
   .about{display:flex;flex-direction:column;align-items:stretch;gap:0}
   .about-body{display:contents}
   .about .section-heading{order:0;margin:0 0 26px}
-  .about-person{order:1;width:min(72%,280px);max-width:280px;align-self:center}
-  .about-person img{width:100%;height:auto;aspect-ratio:385/440}
+  .about-person{order:1;width:100%;max-width:none;align-self:stretch}
+  .about-person .about-photo{width:100%;aspect-ratio:385/440;overflow:hidden}
+  .about-person img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;transform:translate(-22%,-10%) scale(1.4)}
   .about-person figcaption{font-size:13px;margin:12px 0 24px}
   .about-body p{order:2;text-indent:0;line-height:1.55;margin:0 0 16px}
   .about-toggle{order:3;align-self:flex-start}
