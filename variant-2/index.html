@@ -6,7 +6,7 @@
   <title>Анна Замотина — дизайн интерьера в Москве</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Prata&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="layout.css?v=airy1"><link rel="stylesheet" href="preloader.css?v=2"><script defer src="../app.js?v=14"></script><style>
+  <link rel="stylesheet" href="layout.css?v=airy1"><link rel="stylesheet" href="preloader.css?v=3"><script defer src="../app.js?v=14"></script><style>
 .project-cursor{position:fixed;left:0;top:0;z-index:4;pointer-events:none;white-space:nowrap;padding:12px 18px;font:500 12px/1.3 Montserrat,Arial,sans-serif;letter-spacing:.03em;color:#fff;background:rgba(45,57,61,.64)}
 </style><style>
 #interiors{position:relative;isolation:isolate;overflow:hidden;padding-top:40px;align-items:flex-start;background:#2d393d}
@@ -34,7 +34,7 @@
 .header.is-scrolled .brand .az-dark{opacity:1}
 </style></head>
 <body>
-<div class="door-preloader" aria-hidden="true"><div class="door-stage"><div class="door-reveal"></div><div class="door-surround"></div><div class="door-leaf door-left"></div><div class="door-leaf door-right"></div></div></div>
+<div class="door-preloader" aria-hidden="true"><div class="door-stage"><div class="door-leaf door-left"><span class="door-handle"><span class="door-lever"></span></span></div><div class="door-leaf door-right"><span class="door-handle"><span class="door-lever"></span></span></div></div></div>
 <svg style="position:absolute" class="logo-filter" aria-hidden="true" focusable="false" width="0" height="0"><filter id="brand-tone" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".373 0 0 0 .188 0 .365 0 0 .137 0 0 .313 0 .122 0 0 0 1 0"/></filter></svg>
 <header class="header" id="top">
   <a class="brand" href="#top" aria-label="Анна Замотина — на главную"><img class="az-light" src="az-light.png" alt=""><img class="az-dark" src="az-dark.png" alt=""></a>
@@ -193,7 +193,7 @@
     if (started) return;
     started = true;
     preloader.classList.add('is-opening');
-    setTimeout(() => preloader.remove(), 3600);
+    setTimeout(() => preloader.remove(), 3200);
   };
   if (document.readyState === 'complete') openDoors();
   else window.addEventListener('load', openDoors, {once:true});

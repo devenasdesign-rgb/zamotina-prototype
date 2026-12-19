@@ -1,18 +1,21 @@
-/* One architectural image supplies the frame and both moving door leaves. */
-.door-preloader{position:fixed;inset:0;z-index:30;overflow:hidden;pointer-events:auto;perspective:720px}
-.door-stage{position:absolute;left:50%;top:50%;width:max(100vw,177.872vh);height:max(100vh,56.218vw);transform:translate(-50%,-50%);transform-style:preserve-3d}
-.door-surround,.door-leaf{position:absolute;background-image:url('doors-closed.png');background-repeat:no-repeat}
-.door-surround{inset:0;background-size:100% 100%;-webkit-mask:linear-gradient(#000 0 0) top/100% 11.7% no-repeat,linear-gradient(#000 0 0) bottom/100% 4.8% no-repeat,linear-gradient(#000 0 0) left/26.2% 100% no-repeat,linear-gradient(#000 0 0) right/26.2% 100% no-repeat;mask:linear-gradient(#000 0 0) top/100% 11.7% no-repeat,linear-gradient(#000 0 0) bottom/100% 4.8% no-repeat,linear-gradient(#000 0 0) left/26.2% 100% no-repeat,linear-gradient(#000 0 0) right/26.2% 100% no-repeat}
-.door-reveal{position:absolute;left:26.2%;top:11.7%;width:47.6%;height:83.5%;box-shadow:inset 34px 0 48px -16px #211d1aab,inset -34px 0 48px -16px #211d1aab,inset 0 28px 42px -24px #211d1a73;opacity:0;pointer-events:none}
-.door-leaf{top:11.7%;bottom:4.8%;width:23.8%;background-size:420.168% 119.76%;background-position-y:70.91%;backface-visibility:hidden;will-change:transform,filter}
-.door-left{left:26.2%;background-position-x:34.38%;transform-origin:left center}
-.door-right{right:26.2%;background-position-x:65.62%;transform-origin:right center}
-.door-preloader.is-opening{animation:door-scene-out 3.4s ease forwards}
-.is-opening .door-reveal{animation:doorway-shadow 3.05s ease .18s both}
-.is-opening .door-left{animation:door-open-left 2.45s cubic-bezier(.48,.02,.18,1) .25s both}
-.is-opening .door-right{animation:door-open-right 2.45s cubic-bezier(.48,.02,.18,1) .25s both}
-@keyframes door-open-left{0%{transform:rotateY(0);filter:brightness(1)}55%{filter:brightness(.84)}100%{transform:rotateY(-108deg);filter:brightness(.67)}}
-@keyframes door-open-right{0%{transform:rotateY(0);filter:brightness(1)}55%{filter:brightness(.84)}100%{transform:rotateY(108deg);filter:brightness(.67)}}
-@keyframes doorway-shadow{0%,8%{opacity:0}32%,76%{opacity:1}100%{opacity:0}}
-@keyframes door-scene-out{0%,82%{opacity:1}100%{opacity:0;visibility:hidden;pointer-events:none}}
+/* Two uninterrupted door leaves slide aside after the handles turn. */
+.door-preloader{position:fixed;inset:0;z-index:30;overflow:hidden;pointer-events:auto}
+.door-stage{position:absolute;left:50%;top:50%;width:max(100vw,177.872vh);height:max(100vh,56.218vw);transform:translate(-50%,-50%)}
+.door-leaf{position:absolute;top:0;bottom:0;width:50%;background-image:url('doors-full.png');background-repeat:no-repeat;background-size:200% 100%;will-change:transform}
+.door-left{left:0;background-position:left center;box-shadow:12px 0 32px #211d1a42}
+.door-right{right:0;background-position:right center;box-shadow:-12px 0 32px #211d1a42}
+.door-handle{position:absolute;top:45.8%;width:20px;height:20px;border-radius:50%;border:2px solid #9a7138;background:radial-gradient(circle at 35% 30%,#e0c58d 0%,#b48b50 52%,#79582f 100%);box-shadow:0 2px 3px #241b154d,0 0 0 2px #e6d4ad55}
+.door-left .door-handle{right:32px}
+.door-right .door-handle{left:32px}
+.door-lever{position:absolute;top:4px;width:54px;height:8px;border-radius:4px;background:linear-gradient(180deg,#ead3a3 0%,#bc965c 40%,#8d693b 100%);box-shadow:0 3px 4px #241b1559}
+.door-left .door-lever{right:9px;transform-origin:calc(100% - 9px) center}
+.door-right .door-lever{left:9px;transform-origin:9px center}
+.is-opening .door-left .door-lever{animation:handle-turn-left .72s cubic-bezier(.2,.8,.2,1) .18s forwards}
+.is-opening .door-right .door-lever{animation:handle-turn-right .72s cubic-bezier(.2,.8,.2,1) .18s forwards}
+.is-opening .door-left{animation:doors-part-left 2.15s cubic-bezier(.76,0,.24,1) .85s forwards}
+.is-opening .door-right{animation:doors-part-right 2.15s cubic-bezier(.76,0,.24,1) .85s forwards}
+@keyframes handle-turn-left{to{transform:rotate(-34deg)}}
+@keyframes handle-turn-right{to{transform:rotate(34deg)}}
+@keyframes doors-part-left{to{transform:translateX(-100%)}}
+@keyframes doors-part-right{to{transform:translateX(100%)}}
 @media(prefers-reduced-motion:reduce){.door-preloader{display:none}}
